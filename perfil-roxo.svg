@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Yasmin Siqueira Lobo — Desenvolvimento web e mobile">
+<defs><linearGradient id="bg" x2="1" y2=".35"><stop stop-color="#100e20"/><stop offset="1" stop-color="#30175d"/></linearGradient><linearGradient id="line"><stop stop-color="#7051e9"/><stop offset="1" stop-color="#ecbcff"/></linearGradient></defs>
+<rect width="1200" height="300" rx="24" fill="url(#bg)"/>
+<g fill="none" stroke="url(#line)" stroke-width="2"><path opacity="0.32" d="M640 300 Q825 -105 1200 38"/>
+<path opacity="0.34400000000000003" d="M650 300 Q831 -94 1200 47"/>
+<path opacity="0.368" d="M660 300 Q837 -83 1200 56"/>
+<path opacity="0.392" d="M670 300 Q843 -72 1200 65"/>
+<path opacity="0.41600000000000004" d="M680 300 Q849 -61 1200 74"/>
+<path opacity="0.44" d="M690 300 Q855 -50 1200 83"/>
+<path opacity="0.464" d="M700 300 Q861 -39 1200 92"/>
+<path opacity="0.488" d="M710 300 Q867 -28 1200 101"/>
+<path opacity="0.512" d="M720 300 Q873 -17 1200 110"/>
+<path opacity="0.536" d="M730 300 Q879 -6 1200 119"/>
+<path opacity="0.56" d="M740 300 Q885 5 1200 128"/>
+<path opacity="0.5840000000000001" d="M750 300 Q891 16 1200 137"/>
+<path opacity="0.6080000000000001" d="M760 300 Q897 27 1200 146"/>
+<path opacity="0.632" d="M770 300 Q903 38 1200 155"/>
+<path opacity="0.656" d="M780 300 Q909 49 1200 164"/>
+<path opacity="0.6799999999999999" d="M790 300 Q915 60 1200 173"/>
+<path opacity="0.704" d="M800 300 Q921 71 1200 182"/>
+<path opacity="0.728" d="M810 300 Q927 82 1200 191"/>
+<path opacity="0.752" d="M820 300 Q933 93 1200 200"/>
+<path opacity="0.776" d="M830 300 Q939 104 1200 209"/>
+<path opacity="0.8" d="M840 300 Q945 115 1200 218"/>
+<path opacity="0.8240000000000001" d="M850 300 Q951 126 1200 227"/>
+<path opacity="0.8480000000000001" d="M860 300 Q957 137 1200 236"/>
+<path opacity="0.8720000000000001" d="M870 300 Q963 148 1200 245"/>
+<path opacity="0.8960000000000001" d="M880 300 Q969 159 1200 254"/></g>
+<g font-family="Arial,Helvetica,sans-serif"><text x="64" y="80" font-size="19" font-weight="bold" letter-spacing="5" fill="#c5a3ff">WEB  /  MOBILE</text><text x="60" y="164" font-size="66" letter-spacing="-2" font-weight="bold" fill="#faf7ff">Yasmin Siqueira Lobo</text><text x="64" y="222" font-size="29" fill="#d5c8f5">Desenvolvedora de Software Júnior</text></g></svg>
