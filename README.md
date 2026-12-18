@@ -1,128 +1,42 @@
-
-## Olá, eu sou a Yasmin! 👋
-
-<div align="right">
-
-
-</div>
-
-
-
-
-<div align="center">
-
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?size=30&color=8833D7&width=600&height=60&lines=Bem+vinda(o)+ao+meu+Perfil!+😉)](https://git.io/typing-svg)
-
-</div>
-
-
-
-<br>
-
-<div>
-  <img align="right" alt="Git-Computador" width="200px" height="200px" src="https://media.giphy.com/media/juua9i2c2fA0AIp2iq/giphy.gif"/>
-</div>
-
-```javascript
-class SobreMim {
-  nome     = 'Yasmin Siqueira Lobo';
-  area     = 'Desenvolvimento de Software';
-  trabalho = 'Programadora Júnior';
-  local    = 'Caçapava - SP';
-}
-```
-
-<br>
-
-- 👩‍💻 Desenvolvedora de Software  
-- 💼 Programadora Júnior na Hermanos Soluções em TI  
-- 🎓 Cursando Análise e Desenvolvimento de Sistemas (SENAI)  
-- 👩‍🎓 Técnica em Desenvolvimento de Sistemas  
-- 🚀 Experiência com React, React Native e JSP  
-- 🔐 Interesse em Cibersegurança e Análise de Dados  
-- 🤖 Desenvolvimento de chatbot com integração de APIs  
-- 📚 Sempre em evolução e aprendizado contínuo  
-
-<br>
-
-# ⌨️ Linguagens
-
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python)
-![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=database)
-
-# 📚 Bibliotecas & Framework
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase)
-
-# 🛠️ Ferramentas & Plataformas
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
-![DBeaver](https://img.shields.io/badge/DBeaver-372923?style=for-the-badge&logo=dbeaver)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman)
-![VS Code](https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual-studio-code)
-
-# 🔝 Linguagens mais usadas
+![Yasmin Siqueira Lobo — Desenvolvimento web e mobile](./perfil-roxo.svg)
 
 <p align="center">
- <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YasminLobo&layout=compact&theme=cobalt"/>
+  <a href="https://www.linkedin.com/in/yasminslobo/"><img alt="LinkedIn de Yasmin" src="https://img.shields.io/badge/LinkedIn-7851C9?style=for-the-badge" /></a>
+  <a href="https://github.com/YasminLobo?tab=repositories"><img alt="Repositórios públicos" src="https://img.shields.io/badge/Repositórios-392657?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
 </p>
 
-# 👩‍💼 Experiência de trabalho
+Sou a **Yasmin**, desenvolvedora de Caçapava (SP). Na Hermanos TI, desenvolvi aplicativos com **React Native** e sites com **React.js**. Também corrigi bugs, implementei funcionalidades e atendi chamados de suporte. Trabalhei com **PostgreSQL** usando o DBeaver.
 
-### 💻 Programadora Júnior — Hermanos Soluções em TI
-- Desenvolvimento com React, React Native e JSP  
-- Correção de bugs e suporte a usuários  
-- Manipulação de banco de dados (SQL Navigator e DBeaver)  
-- Manutenções corretivas e evolutivas  
+No SENAI Taubaté, desenvolvi um chatbot de atendimento e automatizei planilhas, relatórios e dashboards com Excel e VBA. Sou técnica em Desenvolvimento de Sistemas pelo SENAI.
 
-### 🏫 Estagiária — SENAI Taubaté
-- Desenvolvimento de chatbot com APIs  
-- Redução de 30% no tempo de atendimento  
+## Projetos em destaque
 
-# 👩‍🎓 Formação acadêmica
+**SmartDrive · Segurança em estacionamentos**  
+Com minha equipe, desenvolvi um sistema que mede a velocidade dos veículos, identifica placas e avisa o motorista pelo aplicativo. O projeto combina React Native, Node.js, MySQL, ESP32-CAM e reconhecimento óptico de caracteres.
 
-**Análise e Desenvolvimento de Sistemas (cursando)**  
-SENAI Taubaté  
+**Comunicação alternativa · Acessibilidade**  
+Desenvolvi um sistema offline que permite a pessoas com limitações motoras se comunicar por movimentos da cabeça. Uma webcam comum captura os movimentos, processados com Python, OpenCV e MediaPipe.
 
-**Técnico em Desenvolvimento de Sistemas (concluído)**  
-SENAI Taubaté  
+## Código para explorar
 
-# 🚀 Projetos
+- **[Logus](https://github.com/YasminLobo/logus-site)** — site institucional com vídeo, página para entregadores e interface de rastreio.
+- **[Dashboard de peças](https://github.com/YasminLobo/dashboard_pecas)** — aplicação PHP com telas para peças, cores, materiais e monitoramento.
+- **[Bloom Gardening](https://github.com/YasminLobo/BLOOM-GARDENING2)** — convite digital com galeria de fotos e localização do evento, em HTML, CSS e JavaScript.
 
-- 🔐 IDS para Redes Industriais com IA (Raspberry Pi + ESP32)  
-- ❤️ Plataforma Doa Mais (doação de sangue)  
-- 📱 App de serviços freelance (React Native + Firebase)  
+## Tecnologias
 
-# 📜 Certificações
+<img src="https://skillicons.dev/icons?i=react,js,html,css,php,python,postgres,mysql,git,github&amp;theme=dark" alt="React, JavaScript, HTML, CSS, PHP, Python, PostgreSQL, MySQL, Git e GitHub" />
 
-- JavaScript e Python — CISCO  
-- Inteligência Artificial — SENAI  
-- Cybersecurity — FIAP  
-- Pentest — DESEC  
-- Power BI e Excel  
+**Web e mobile** · JavaScript, React.js, React Native, HTML, CSS, PHP e JSP  
+**Dados e automação** · Python, SQL, PostgreSQL, MySQL, DBeaver e VBA  
+**Ferramentas** · Git, GitHub e SQL Navigator
 
-# 🌎 Idiomas
+**Cursos e certificações** · JavaScript e Python (Cisco), Inteligência Artificial (SENAI), Segurança Cibernética (FIAP), Pentest (DESEC), Power BI e Excel.
 
-- 🇺🇸 Inglês Intermediário  
+## Atividade no GitHub
 
-# ✉️ Contatos
+![Seguidores no GitHub](https://img.shields.io/github/followers/YasminLobo?style=flat-square&label=Seguidores&color=8057c7&labelColor=302349) ![Estrelas no GitHub](https://img.shields.io/github/stars/YasminLobo?style=flat-square&label=Estrelas&color=8057c7&labelColor=302349)
 
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yasminsiqueiralobo@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yasminslobo/)
-[![GitHub](https://img.shields.io/github/followers/YasminLobo?style=social&label=@YasminLobo)](https://github.com/YasminLobo)
+[Histórico de contribuições](https://github.com/YasminLobo?tab=overview#js-contribution-activity) · [Repositórios por atualização](https://github.com/YasminLobo?tab=repositories&sort=updated)
 
-# 📊 Estatísticas no GitHub
-
-<p align="center">
-   <img width="48%" src="https://github-readme-stats.vercel.app/api?username=YasminLobo&show_icons=true&theme=cobalt" />
-   <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YasminLobo&layout=compact&theme=cobalt" />
-</p>
-
-<br>
-
-![Snake animation](https://github.com/AnaProgramando/AnaProgramando/blob/output/github-contribution-grid-snake.svg)
-
-<br>
+**Inglês intermediário** · [Vamos conversar pelo LinkedIn](https://www.linkedin.com/in/yasminslobo/)
